@@ -9,6 +9,7 @@ _Save the AI_ is a research-based creative campaign exploring the environmental 
 
 **If you are referencing the _Save the AI_ campaign, please cite the research publication below.** This paper provides the most complete account of the campaign, its methods, and its research findings.
 
+
 ## Recommended Citation
 
 ### Humour as Resistance: Visceralizing the Environmental and Social Impact of AI through Humour-based Creative Practices
